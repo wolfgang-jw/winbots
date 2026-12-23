@@ -11,7 +11,7 @@
  */
 import { Hono } from "hono";
 import { resolve } from "path";
-import { serveStatic } from "hono/bun";
+import { serveStatic } from "@hono/bun";
 import { env } from "@/infra/env";
 import { errorHandler, notFoundHandler } from "@/middleware/error";
 import healthRoute from "@/routes/health";

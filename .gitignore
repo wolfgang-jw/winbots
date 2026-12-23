@@ -1,6 +1,4 @@
-.bun/
-.vscode/
+bun/
+data/
 node_modules/
 env.json
-BotsAI-Portable-v*.zip
-data/

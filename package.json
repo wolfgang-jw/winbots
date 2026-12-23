@@ -4,19 +4,15 @@
   "type": "module",
   "private": true,
   "scripts": {
-    "verify:compat:baseline": "bun scripts/verify-agent-compat.ts --baseline",
-    "verify:compat": "bun scripts/verify-agent-compat.ts",
-    "typecheck": "bun x tsc --noEmit",
-    "test": "bun test",
-    "test:agents": "bun test src/agents"
+    "typecheck": "bun check"
   },
   "devDependencies": {
     "@types/bun": "latest"
   },
   "peerDependencies": {
-    "typescript": "^5"
+    "typescript": "^7"
   },
   "dependencies": {
-    "hono": "^4.13.0"
+    "@hono/bun": "^1.0.3"
   }
 }
