@@ -6,6 +6,12 @@ To install dependencies:
 bun install
 ```
 
+To initialize a package (creates a new project, or sets up `package.json` etc. in existing code you just cloned):
+
+```bash
+bun init -y
+```
+
 To run:
 
 ```bash
